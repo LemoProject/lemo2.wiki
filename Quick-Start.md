@@ -1,4 +1,3 @@
-QUICK START
 1. Checkout the lemo git repository
 
 2. Download the binary distribution of Apache Karaf 3 for your operating system (https://karaf.apache.org/index/community/download.html#Karaf3.0.3), unpack the downloaded archive
