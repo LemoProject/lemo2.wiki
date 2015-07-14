@@ -9,7 +9,7 @@ felix.fileinstall.dir = <workspace>/lemo/target/bundles
 felix.fileinstall.poll = 100  
 This will check the Maven output directory for changes ever 100ms and update the bundles. Only slashes (/) are supported for path, even on Windows.
 
-5. Start Karaf bin/karaf. 
+5. Start Karaf with command bin/karaf or bin/karaf.bat 
 
 6. In the Karaf console, install the lemo features with the following command:  
 feature:install lemo-develop
