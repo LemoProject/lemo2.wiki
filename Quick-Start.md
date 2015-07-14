@@ -1,6 +1,6 @@
 1. Checkout the lemo git repository use LemoProject/lemo2 with branch: develop 
 
-2. Download the binary distribution of Apache Karaf 3 for your operating system (https://karaf.apache.org/index/community/download.html#Karaf3.0.3), unpack the downloaded archive
+2. Download the binary distribution of Apache Karaf 3 for your operating system (https://karaf.apache.org/index/community/download.html#Karaf3.0.4), unpack the downloaded archive. (Take the latest 3.x.x Version or search for the 3.0.4 Version)
 
 3. Copy the lemo-features.xml file into the Karaf deploy/ directory
 
